@@ -1,6 +1,1 @@
-<p align="center">‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿</p>
-
-<p align="center">hey! when you’re gazing into someone’s eyes </p>
-<p align="center">the love you see in there is what really matter
-	
-<p align="center"> ‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿
+![alt tag](https://i.postimg.cc/9fT9Hdzv/IMG-0668.jpg)
